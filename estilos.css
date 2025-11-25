@@ -1,0 +1,87 @@
+*{
+    background-color: #faebd7;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#menu-toggle{
+
+    display: none ; /* oculta el checkbox*/
+
+}
+
+.hamburguesa{
+    display: none; /* oculto el icono hamburguesa*/
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #000000;
+}
+
+#imagen{
+    text-align: center;
+    
+}
+
+#imagen img{
+    width: 60%; /*en relacion al tamanho de pantalla*/
+    /*display: block;*/
+    border-radius: 20px;
+  
+}
+
+.texto-imagen p{
+    padding: 10px;
+    font-size: 1rem;
+
+}
+
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /*dos columnas iguales*/
+    gap: 20px; /*espacio entre los items*/
+    padding: 20px;
+
+}
+
+.item{
+
+    background-color: #adff2f;
+    padding: 40px;
+    text-align: center;
+    color: #0000ff;
+
+}
+
+@media (max-width:600px) {
+
+    .hamburguesa{
+        display: block; /*aparece mi menu hamburguesa*/
+    }
+
+    .menu{
+        display: none;
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    #check:checked + label + .menu {
+        display: flex;
+    }
+
+      .galeria{
+        grid-template-columns: 1fr;
+    }
+
+    
+}
+
